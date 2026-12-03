@@ -1,114 +1,92 @@
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · tearcake</sub></p>
-<h1>Aditya Chavan</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+# Aditya Chavan
 
-<p><a href="https://github.com/tearcake">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/137613216?u=8c7b5e772edafc0ec538dbbd5927074a21f8dddf&amp;v=4" width="180" alt="Aditya Chavan GitHub avatar" />
-</td>
-</tr>
-</table>
+### Computer Engineering Student | AI/ML & Full-Stack Developer
+
+I build practical AI systems, experiment with deep learning and LLM applications, and turn prototypes into usable software.
+
+[GitHub](https://github.com/TearCake) · [LinkedIn](https://linkedin.com/in/aditya-chavan-500a59267) · [Email](mailto:adityachavan1357@gmail.com) · [Portfolio](https://github.com/TearCake/portfolio)
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · TypeScript · JavaScript</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>55 repositories · 13 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>300 contributions · 102 active days</p></td>
-</tr>
-</table>
+## About Me
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
+- 🎓 **B.Tech in Computer Engineering, Honours in Next-Gen AI** at Vidyalankar Institute of Technology, Mumbai. **CGPA: 9.75/10**.
+- 💼 Former **Flutter Developer Intern at DreamVentz**, working with Flutter, Dart, and Supabase.
+- 🧠 Interested in **machine learning, deep learning, multimodal AI, LLM applications, RAG, and Explainable AI**.
+- 🛠️ I enjoy working across the stack: model development, APIs, databases, cloud deployment, and frontend interfaces.
+- 🎯 Open to opportunities in **AI/ML engineering and software development**.
 
-<h2>Proof at a glance</h2>
+## Featured Projects
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>55</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>13</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>300</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>9</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+### [Codebase Contradiction Detector](https://github.com/TearCake/codebase-contradiction-detector)
+A repository-intelligence tool that builds context around claims in source code, documentation, specifications, tests, and configuration files to identify and surface conflicting information. Built for **BuildSprint 2026**.
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=tearcake"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=tearcake&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137613216%3Fu%3D8c7b5e772edafc0ec538dbbd5927074a21f8dddf%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=tearcake&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137613216%3Fu%3D8c7b5e772edafc0ec538dbbd5927074a21f8dddf%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Aditya Chavan GitHub proof metrics" />
-</picture></a>
-</p>
+`TypeScript` `Next.js` `Repository Analysis` `LLM-assisted Evaluation`
 
-<h2>Selected work</h2>
+### [AadhaarGuard: Explainable Document Forgery Detection](https://github.com/TearCake/aadharguard)
+A document-forensics system that localizes suspicious or missing Aadhaar components with **YOLOv11**, converts detections into structured features, and estimates document-level fraud risk using an ensemble of **XGBoost, LightGBM, and CatBoost**. Uses **SHAP and LIME** to make model decisions easier to inspect.
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=tearcake&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137613216%3Fu%3D8c7b5e772edafc0ec538dbbd5927074a21f8dddf%26v%3D4&repos=tearcake%2Fvideo-sentiment-model%2Ctearcake%2Faudio-classifier%2Ctearcake%2FPicassa&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=tearcake&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137613216%3Fu%3D8c7b5e772edafc0ec538dbbd5927074a21f8dddf%26v%3D4&repos=tearcake%2Fvideo-sentiment-model%2Ctearcake%2Faudio-classifier%2Ctearcake%2FPicassa&v=recruiter-projects-1&mode=dark" width="100%" alt="Aditya Chavan selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/TearCake/video-sentiment-model">video-sentiment-model</a></h3>
-<p>A selected public project.</p>
-<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/TearCake/video-sentiment-model">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+`Python` `YOLOv11` `Computer Vision` `XGBoost` `SHAP` `LIME`
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/TearCake/audio-classifier">audio-classifier</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/TearCake/Picassa">Picassa</a></h3><p>Pinterest clone</p><p><sub>JavaScript · ⭐ 1</sub></p></td>
-</tr>
-</table>
+### [Multimodal Video Sentiment & Emotion Analysis](https://github.com/TearCake/video-sentiment-model)
+A tri-modal deep learning model that predicts sentiment and emotion from video by combining text, visual, and audio features. Uses **BERT** for text, **3D ResNet-18** for video, and a **1D CNN** over Mel spectrograms, trained on the **MELD** dataset. The training workflow integrates AWS SageMaker and S3.
 
-<h2>Technical toolkit</h2>
+`PyTorch` `Hugging Face Transformers` `BERT` `3D CNN` `AWS SageMaker` `S3`
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=tearcake&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137613216%3Fu%3D8c7b5e772edafc0ec538dbbd5927074a21f8dddf%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=tearcake&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137613216%3Fu%3D8c7b5e772edafc0ec538dbbd5927074a21f8dddf%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Aditya Chavan technology stack" />
-</picture>
-</p>
+### [LensAI: AI Video Meeting Assistant](https://github.com/TearCake/nlp-mini)
+A meeting workspace that transcribes audio/video, generates summaries and action items, and lets users ask questions about meetings through a retrieval-augmented chat pipeline. Includes a React frontend, FastAPI backend, Whisper/Sarvam transcription, LangChain, and ChromaDB.
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>90% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>3% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>3% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>2% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>1% of public code</sub></td>
-</tr>
-</table>
+`Python` `FastAPI` `Whisper` `LangChain` `ChromaDB` `React`
 
-<h2>Consistency signal</h2>
+### [LENS: Learning Explainability Navigation System](https://github.com/TearCake/LENS)
+An end-to-end Explainable AI and MLOps platform for tabular machine learning. It supports dataset preprocessing, training multiple models, experiment tracking with MLflow, and local/global explanations with SHAP.
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=tearcake&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137613216%3Fu%3D8c7b5e772edafc0ec538dbbd5927074a21f8dddf%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=tearcake&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137613216%3Fu%3D8c7b5e772edafc0ec538dbbd5927074a21f8dddf%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Aditya Chavan contribution activity" />
-</picture>
-</p>
+`Python` `FastAPI` `React` `Scikit-learn` `XGBoost` `SHAP` `MLflow`
 
-<hr />
+### [Audio Classifier & Visualizer](https://github.com/TearCake/audio-classifier)
+A local-first audio classification application with a PyTorch inference API and a Next.js interface for exploring predictions, waveforms, spectrograms, and intermediate CNN feature maps.
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/tearcake">GitHub</a></td>
-</tr>
-</table>
+`PyTorch` `FastAPI` `Next.js` `React` `TypeScript`
 
-<p align="center"><sub>Aditya Chavan · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=tearcake">GitSkins</a></sub></p>
+## Other Work
+
+- [GrievanceGPT](https://github.com/TearCake/GrievanceGPT): Agentic AI hackathon prototype for grievance classification, portal routing, and formal complaint drafting with Gemini and FastAPI.
+- [Vehicle Damage Detection](https://github.com/TearCake/car-damage-detection): YOLOv8-based vehicle damage detection with severity and car-part labels, served through Streamlit.
+- [DevOps Timesheet Management](https://github.com/TearCake/devops-timesheet): Full-stack timesheet application with a React frontend, Spring Boot API, MySQL, Jenkins CI/CD, Docker, and Ansible.
+- [Picassa](https://github.com/TearCake/Picassa): Full-stack image-sharing application with a layer-based image editor.
+
+## Technical Skills
+
+| Area | Tools & Technologies |
+| --- | --- |
+| **Programming** | Python, JavaScript, TypeScript, Java, Dart, SQL |
+| **AI / Machine Learning** | PyTorch, Scikit-learn, TensorFlow, Ultralytics YOLO, OpenCV, SHAP, LIME, MLflow |
+| **LLMs & NLP** | Hugging Face Transformers, BERT, LangChain, RAG, Whisper, ChromaDB |
+| **Backend & Cloud** | FastAPI, Node.js, Express.js, AWS SageMaker, AWS S3, Docker |
+| **Frontend & Mobile** | React, Next.js, Vite, Tailwind CSS, Flutter |
+| **Databases** | MySQL, PostgreSQL, MongoDB, SQLite, Supabase |
+| **Developer Tools** | Git, GitHub, Jupyter, Kaggle, Linux |
+
+## Experience & Education
+
+**Flutter Developer Intern · DreamVentz**  
+Worked on a Flutter application using Dart and Supabase for authentication, PostgreSQL-backed data, and storage.
+
+**B.Tech Computer Engineering, Honours in Next-Gen AI · Vidyalankar Institute of Technology, Mumbai**  
+CGPA: **9.75/10**
+
+---
+
+<div align="center">
+
+### Let's connect
+
+I'm interested in building useful AI products and reliable software. Feel free to reach out about collaboration, internships, or engineering opportunities.
+
+[GitHub](https://github.com/TearCake) · [LinkedIn](https://linkedin.com/in/aditya-chavan-500a59267) · [Email](mailto:adityachavan1357@gmail.com)
+
+</div>
