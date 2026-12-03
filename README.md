@@ -22,32 +22,14 @@ I build practical AI systems, experiment with deep learning and LLM applications
 
 ## Featured Projects
 
-### [Codebase Contradiction Detector](https://github.com/TearCake/codebase-contradiction-detector)
-A repository-intelligence tool that builds context around claims in source code, documentation, specifications, tests, and configuration files to identify and surface conflicting information. Built for **BuildSprint 2026**.
-
-`TypeScript` `Next.js` `Repository Analysis` `LLM-assisted Evaluation`
-
-### [AadhaarGuard: Explainable Document Forgery Detection](https://github.com/TearCake/aadharguard)
-A document-forensics system that localizes suspicious or missing Aadhaar components with **YOLOv11**, converts detections into structured features, and estimates document-level fraud risk using an ensemble of **XGBoost, LightGBM, and CatBoost**. Uses **SHAP and LIME** to make model decisions easier to inspect.
-
-`Python` `YOLOv11` `Computer Vision` `XGBoost` `SHAP` `LIME`
-
 ### [Multimodal Video Sentiment & Emotion Analysis](https://github.com/TearCake/video-sentiment-model)
+
 A tri-modal deep learning model that predicts sentiment and emotion from video by combining text, visual, and audio features. Uses **BERT** for text, **3D ResNet-18** for video, and a **1D CNN** over Mel spectrograms, trained on the **MELD** dataset. The training workflow integrates AWS SageMaker and S3.
 
 `PyTorch` `Hugging Face Transformers` `BERT` `3D CNN` `AWS SageMaker` `S3`
 
-### [LensAI: AI Video Meeting Assistant](https://github.com/TearCake/nlp-mini)
-A meeting workspace that transcribes audio/video, generates summaries and action items, and lets users ask questions about meetings through a retrieval-augmented chat pipeline. Includes a React frontend, FastAPI backend, Whisper/Sarvam transcription, LangChain, and ChromaDB.
-
-`Python` `FastAPI` `Whisper` `LangChain` `ChromaDB` `React`
-
-### [LENS: Learning Explainability Navigation System](https://github.com/TearCake/LENS)
-An end-to-end Explainable AI and MLOps platform for tabular machine learning. It supports dataset preprocessing, training multiple models, experiment tracking with MLflow, and local/global explanations with SHAP.
-
-`Python` `FastAPI` `React` `Scikit-learn` `XGBoost` `SHAP` `MLflow`
-
 ### [Audio Classifier & Visualizer](https://github.com/TearCake/audio-classifier)
+
 A local-first audio classification application with a PyTorch inference API and a Next.js interface for exploring predictions, waveforms, spectrograms, and intermediate CNN feature maps.
 
 `PyTorch` `FastAPI` `Next.js` `React` `TypeScript`
