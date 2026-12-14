@@ -6,7 +6,7 @@
 
 I build practical AI systems, experiment with deep learning and LLM applications, and turn prototypes into usable software.
 
-[GitHub](https://github.com/TearCake) · [LinkedIn](https://linkedin.com/in/aditya-chavan-500a59267) · [Email](mailto:adityachavan1357@gmail.com) · [Portfolio](https://github.com/TearCake/portfolio)
+[LinkedIn](https://linkedin.com/in/aditya-chavan-500a59267) · [Email](mailto:adityachavan1357@gmail.com) · [Portfolio](https://github.com/TearCake/portfolio)
 
 </div>
 
